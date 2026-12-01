@@ -28,7 +28,7 @@ My research focuses on advancing **Multimodal Generative AI**, particularly by e
 
 * **[Unpaired Image-to-Image Translation via Anchored Feature Alignment and Structural Preservation](https://chaksseu.github.io/)** <br>
   **Geonhee Han**, Youngseo Kim, Dohyun Kim, Sehwan Park, Seung Wook Kim, Paul Hongsuck Seo <br>
-  *AAAI 2027 (Accepted)* <br>
+  *AAAI 2027* <br>
 
 * **[Compositional SVG Generation via VLM-Driven Hierarchical Semantic Parsing](https://ku-miil.github.io/semantic-svg-generation/)** <br>
   Sehwan Park\*, Taehoon Kim\*, **Geonhee Han**, Dohyun Kim, Seung Wook Kim, Paul Hongsuck Seo (\* Equal contribution) <br>
