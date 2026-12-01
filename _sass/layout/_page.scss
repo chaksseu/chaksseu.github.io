@@ -36,12 +36,50 @@
 
 @include breakpoint($large) {
   #main.homepage {
-    max-width: 1440px;
+    max-width: 1800px;
+
+    > .sidebar {
+      width: 200px;
+    }
 
     > .page {
-      padding-left: 2%;
+      width: calc(100% - 224px);
+      padding-left: 0;
       padding-right: 0;
     }
+  }
+}
+
+// Give papers the full row when the profile and a long title cannot fit side by side.
+@media (min-width: $large) and (max-width: 1199px) {
+  #main.homepage {
+    > .sidebar, > .page {
+      width: 100%;
+      float: none;
+    }
+
+    > .sidebar {
+      position: static;
+      height: auto;
+      padding: 0;
+      margin: 0 0 1em;
+      max-width: none;
+    }
+
+    .sidebar > [itemscope] {
+      display: flex;
+      align-items: center;
+      gap: 1.5em;
+    }
+
+    .author__avatar, .author__avatar img {
+      width: 96px;
+      height: 96px;
+    }
+
+    .author__content { width: auto; }
+
+    .page__content h3 + ul { padding-left: 1.25em; }
   }
 }
 
