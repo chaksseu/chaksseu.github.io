@@ -34,6 +34,17 @@
   }
 }
 
+@include breakpoint($large) {
+  #main.homepage {
+    max-width: 1440px;
+
+    > .page {
+      padding-left: 2%;
+      padding-right: 0;
+    }
+  }
+}
+
 .page__title {
   margin-top: 0;
   line-height: 1;
