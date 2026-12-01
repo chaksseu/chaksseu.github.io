@@ -26,7 +26,7 @@ My research focuses on advancing **Multimodal Generative AI**, particularly by e
 
 ### International Conference
 
-* **[Unpaired Image-to-Image Translation via Anchored Feature Alignment and Structural Preservation](https://chaksseu.github.io/)** <br>
+* **[Unpaired Image-to-Image Translation via Anchored Feature Alignment and Structural Preservation](https://ku-miil.github.io/TRANS/)** <br>
   **Geonhee Han**, Youngseo Kim, Dohyun Kim, Sehwan Park, Seung Wook Kim, Paul Hongsuck Seo <br>
   *AAAI 2027* <br>
 
