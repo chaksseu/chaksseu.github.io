@@ -20,7 +20,7 @@ My research focuses on advancing **Multimodal Generative AI**, particularly by e
 
 ## 🔥 News
 
-* **[Dec. 2026]** My first-author paper, **[TRANS](https://ku-miil.github.io/TRANS/)**, has been accepted to **AAAI 2027**! 🎉🎉
+* **[Dec. 2026]** My first-author paper, **[TRANS](https://ku-miil.github.io/TRANS/)**, has been accepted to **AAAI 2027**!
 * **[Aug. 2026]** Our paper, **[Compositional SVG Generation](https://ku-miil.github.io/semantic-svg-generation/)**, was accepted to **EMNLP 2026**!
 
 ## 📝 Publications
