@@ -20,7 +20,7 @@ My research focuses on advancing **Multimodal Generative AI**, particularly by e
 
 ## 🔥 News
 
-* **[Dec. 2026]** My first-author paper, TRANS, has been accepted to AAAI 2027!
+* **[Dec. 2026]** My first-author paper, **TRANS**, has been accepted to **AAAI 2027**! 🎉🎉
 
 ## 📝 Publications
 
