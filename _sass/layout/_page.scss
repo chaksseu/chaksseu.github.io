@@ -34,52 +34,87 @@
   }
 }
 
-@include breakpoint($large) {
-  #main.homepage {
-    max-width: 1800px;
+.home-layout {
+  --home-width: 84rem;
+  --home-gutter: clamp(1rem, 2vw, 2rem);
+  padding-bottom: 0;
 
-    > .sidebar {
-      width: 200px;
-    }
-
-    > .page {
-      width: calc(100% - 224px);
-      padding-left: 0;
-      padding-right: 0;
-    }
+  .masthead__inner-wrap, #main.homepage, .page__footer footer {
+    max-width: var(--home-width);
+    padding-left: var(--home-gutter);
+    padding-right: var(--home-gutter);
   }
+
+  .page__footer { position: static; }
 }
 
-// Give papers the full row when the profile and a long title cannot fit side by side.
-@media (min-width: $large) and (max-width: 1199px) {
+#main.homepage {
+  margin-top: 1.5rem;
+
+  // The navigation script adds fixed-sidebar padding inline after every resize.
+  > .sidebar { padding-top: 0 !important; }
+  .page__title:empty { display: none; }
+  .page__content > p { max-width: 80ch; }
+  .page__content hr { display: none; }
+  .page__content h2 { margin: 1.75rem 0 .75rem; }
+  .page__content h3 { margin: 1.1rem 0 .5rem; }
+  .page__content ul { padding-left: 1.25em; }
+  .page__content h3 + ul > li { margin-bottom: .9em; }
+}
+
+@include breakpoint($large) {
   #main.homepage {
-    > .sidebar, > .page {
-      width: 100%;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    align-items: start;
+    gap: 1.5rem;
+
+    // Susy's clearfix pseudo-elements would become additional grid items.
+    &::before, &::after { display: none; }
+
+    > .page, > .sidebar {
+      width: auto;
+      min-width: 0;
+      max-width: none;
+      margin: 0;
+      padding: 0;
       float: none;
     }
 
     > .sidebar {
       position: static;
       height: auto;
-      padding: 0;
-      margin: 0 0 1em;
-      max-width: none;
+      overflow: visible;
     }
+  }
+}
 
+@media (min-width: $large) and (max-width: 1199px) {
+  #main.homepage {
     .sidebar > [itemscope] {
       display: flex;
       align-items: center;
-      gap: 1.5em;
+      gap: 1.5rem;
+      padding-bottom: 1rem;
+      border-bottom: 1px solid var(--global-border-color);
     }
-
-    .author__avatar, .author__avatar img {
-      width: 96px;
-      height: 96px;
-    }
-
+    .author__avatar, .author__avatar img { width: 80px; height: 80px; }
     .author__content { width: auto; }
+    .author__urls-wrapper { margin-left: auto; }
+  }
+}
 
-    .page__content h3 + ul { padding-left: 1.25em; }
+@media (min-width: 1200px) {
+  #main.homepage {
+    grid-template-columns: 11rem minmax(0, 1fr);
+    column-gap: clamp(1.5rem, 2.5vw, 2.75rem);
+
+    > .sidebar {
+      position: sticky;
+      top: calc(#{$masthead-height} + 1rem);
+      max-height: calc(100vh - #{$masthead-height} - 2rem);
+      overflow-y: auto;
+    }
   }
 }
 
