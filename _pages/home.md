@@ -20,14 +20,14 @@ My research focuses on advancing **Multimodal Generative AI**, particularly by e
 
 ## 🔥 News
 
-* **[Dec. 2026]** My first-author paper introducing **[ANCHORS](https://ku-miil.github.io/TRANS/)** has been accepted to **AAAI 2027**! 🎉
+* **[Dec. 2026]** My first-author paper introducing **[ANCHORS](https://ku-miil.github.io/ANCHORS/)** has been accepted to **AAAI 2027**! 🎉
 * **[Aug. 2026]** Our paper, **[Compositional SVG Generation](https://ku-miil.github.io/semantic-svg-generation/)**, was accepted to **EMNLP 2026**! 🎉
 
 ## 📝 Publications
 
 ### International Conference
 
-* **[Unpaired Image-to-Image Translation via Anchored Feature Alignment and Structural Preservation](https://ku-miil.github.io/TRANS/)** <br>
+* **[Unpaired Image-to-Image Translation via Anchored Feature Alignment and Structural Preservation](https://ku-miil.github.io/ANCHORS/)** <br>
   **Geonhee Han**, Youngseo Kim, Dohyun Kim, Sehwan Park, Seung Wook Kim, Paul Hongsuck Seo <br>
   *AAAI 2027 (Accepted)* <br>
 
